@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "234586063745",
+    "project_id": "food-geniy",
+    "storage_bucket": "food-geniy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234586063745:android:c079cd86b406b82c589e80",
+        "android_client_info": {
+          "package_name": "krishlabs.foodgeniy.delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByBumTyHhDEfPUdDKAabwIE7ssKXufcAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234586063745:android:8c9389ad3e83e62b589e80",
+        "android_client_info": {
+          "package_name": "krishlabs.foodgeniy.restraurant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByBumTyHhDEfPUdDKAabwIE7ssKXufcAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234586063745:android:4185b343b94f93f0589e80",
+        "android_client_info": {
+          "package_name": "krishlabs.user.foodgeniy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByBumTyHhDEfPUdDKAabwIE7ssKXufcAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
